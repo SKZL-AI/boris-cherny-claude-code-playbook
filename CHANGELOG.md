@@ -6,6 +6,16 @@ Newest entries first.
 
 ---
 
+## 2026-11-29 — Routine Scan (no changes)
+
+- Scanned 6 sources, no new tips since `2125292098165612585`.
+- Searches run per routine order via `WebSearch`: `bcherny site:x.com`, `bcherny Claude Code tip`, `Boris Cherny new feature Claude Code`, plus fallback checks `site:threadreaderapp.com bcherny`, `site:threads.com boris_cherny`, and `howborisusesclaudecode.com latest`.
+- Direct `WebFetch` on `x.com/bcherny` and `howborisusesclaudecode.com` both failed with `getaddrinfo ENOTFOUND` (DNS-level — outside this session's allowed network domains), consistent with every prior run; only search-index summaries were available.
+- Every dated, sourceable item any search surfaced (Opus 5 prompt-injection thread, workflow recap threads, `/loop` description, auto-mode-default changelog item) is either already catalogued in TIPS.md or predates `last_scan_iso` (2026-11-27T00:00:00Z); no post-anchor primary-source content was found.
+- No retweets/endorsements of Cat Wu, Thariq, Erik Schluntz, or Noah Z. found for this period.
+- Anchor left unchanged (no newer post identified); `last_scan_iso` advanced to 2026-11-29T00:00:00Z.
+- Note: the human-review item flagged on 2026-11-27 (MCP-servers-ship-with-skills tip, [X-Thread](https://x.com/bcherny/status/2125292098165612585), candidate theme 08) remains unresolved — still not added to TIPS.md. Still recommended for manual `/add-tip` review.
+
 ## 2026-11-27 — Routine Scan (no changes)
 
 - Scanned 6 sources, no new tips found strictly after `last_scan_iso` (2026-11-26T00:00:00Z).
