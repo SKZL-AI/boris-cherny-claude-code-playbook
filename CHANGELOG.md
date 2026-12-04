@@ -6,6 +6,16 @@ Newest entries first.
 
 ---
 
+## 2026-12-04 — Routine Scan (no changes)
+
+- Scanned 6 sources, no new tips since `2125292098165612585`.
+- Searches run per routine order via `WebSearch`: `bcherny site:x.com`, `bcherny Claude Code tip`, `Boris Cherny new feature Claude Code December 2026`, plus fallback checks `site:threadreaderapp.com bcherny`, `site:threads.com boris_cherny`, and `howborisusesclaudecode.com latest`.
+- X/Twitter and Threads are not directly crawlable from this environment; only search-index summaries and third-party aggregator pages (en.rattibha.com, threadreaderapp.com) were reachable.
+- Every dated item any search surfaced (worktrees, plan mode, voice input, custom agents, /loop, /teleport, Opus 4.7 adaptive thinking — all already catalogued in TIPS.md) predates `last_scan_iso` or is non-tip background/press coverage with no new actionable content.
+- No retweets/endorsements of Cat Wu, Thariq, Erik Schluntz, or Noah Z. found for this period.
+- Anchor left unchanged (no newer post identified); `last_scan_iso` advanced to 2026-12-04T00:00:00Z.
+- Note: the human-review item flagged on 2026-11-27 (MCP-servers-ship-with-skills tip, [X-Thread](https://x.com/bcherny/status/2125292098165612585), candidate theme 08) remains unresolved for the 7th consecutive day — still not added to TIPS.md via `/add-tip`. Flagging to the maintainer directly this run.
+
 ## 2026-12-03 — Routine Scan (no changes)
 
 - Scanned 6 sources, no new tips since `2125292098165612585`.
