@@ -6,6 +6,14 @@ Newest entries first.
 
 ---
 
+## 2026-12-05 — Routine Scan (no changes)
+
+- Scanned 6 sources, no new tips since `2125292098165612585`.
+- Searches run per routine order via `WebSearch`: `bcherny site:x.com`, `bcherny Claude Code tip`, `Boris Cherny new feature Claude Code`, plus fallback checks `site:threadreaderapp.com bcherny` and `howborisusesclaudecode.com latest`.
+- `WebFetch` to en.rattibha.com, threadreaderapp.com, and howborisusesclaudecode.com was blocked by this environment's network allowlist (DNS did not resolve); only `WebSearch` index summaries were reachable this run.
+- Every item any search surfaced (worktrees, plan mode, `/simplify`, `/batch`, `/loop`, `/teleport`, Chrome-extension self-testing) is already catalogued in TIPS.md; no post dated on or after `last_scan_iso` was found.
+- No retweets/endorsements of Cat Wu, Thariq, Erik Schluntz, or Noah Z. found for this period.
+
 ## 2026-12-04 — Routine Scan (no changes)
 
 - Scanned 6 sources, no new tips since `2125292098165612585`.
