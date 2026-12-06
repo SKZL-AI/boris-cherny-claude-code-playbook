@@ -25,6 +25,10 @@ Newest entries first.
 - 4 same-substance/cross-theme pairs (Part B.3, not auto-merged): `#06.06` vs `#11.02` (Agent Stop Hook, same source thread); `#06.09` vs `#11.03` (Ralph-Wiggum Plugin, same source thread); `#07.02` vs `#13.05` (commit settings.json for team benefit, different URLs); `#04.25` vs `#07.06` (open-source sandbox, same source thread, two angles).
 - Network restriction note: this session's outbound network allowlist has, for every verify run since at least 2026-09-20, permitted only `code.claude.com` and `platform.claude.com` among the hosts cited in TIPS.md (plus Anthropic's own domains generally). 44 of 46 unique source URLs — including every `x.com` status link, which is the large majority of tips — cannot be independently re-verified from this environment. A human (or a session with broader network access) should periodically spot-check a sample of the `x.com` links directly to confirm they are still live, since this automated run cannot.
 
+## 2026-12-06 — Routine Scan (no changes)
+
+- Scanned 6 sources (`bcherny site:x.com`, `bcherny Claude Code`, `Boris Cherny Anthropic tip`, `site:threadreaderapp.com bcherny`, `site:threads.com boris_cherny`, `howborisusesclaudecode latest tips`), no new tips since `2125292098165612585`. All search hits were either pre-existing content (Jan/Feb 2026 tip threads already captured in TIPS.md) or undated secondary summaries; none postdated `last_scan_iso`. Follow-up `WebFetch` to `en.rattibha.com` and `threadreaderapp.com` for direct timeline confirmation failed with `getaddrinfo ENOTFOUND` (outside this session's network allowlist, consistent with every prior scan/verify run since 2026-11-22).
+
 ## 2026-12-05 — Routine Scan (no changes)
 
 - Scanned 6 sources, no new tips since `2125292098165612585`.
