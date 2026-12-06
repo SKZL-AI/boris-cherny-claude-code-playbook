@@ -1433,7 +1433,7 @@ Claude Desktop is now available in beta for Ubuntu 22.04+ and Debian 12+ (x86_64
 
 last_scan_iso: "2026-12-05T00:00:00Z"
 last_scan_anchor_tweet_id: "2125292098165612585"
-last_verify_iso: "2026-11-22T07:11:05Z"
+last_verify_iso: "2026-12-06T07:09:53Z"
 last_tip_id_per_theme:
   "01": 9
   "02": 6
