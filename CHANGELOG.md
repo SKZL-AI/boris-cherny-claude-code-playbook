@@ -6,6 +6,11 @@ Newest entries first.
 
 ---
 
+## 2026-12-07 — Routine Scan (no changes)
+
+- Scanned 6 sources, no new tips since `2125292098165612585`.
+- Searches run per routine order via `WebSearch`: `bcherny site:x.com`, `bcherny Claude Code tip`, `Boris Cherny new feature Claude Code`, plus fallback checks `site:threadreaderapp.com bcherny`, `site:threads.com boris_cherny`, and `howborisusesclaudecode.com latest`. All hits were third-party aggregators/mirrors (rattibha.com, threadreaderapp.com, Product Hunt, Substack, DEV.to, etc.) recapping pre-existing content from January–July 2026, already captured in TIPS.md; none postdated `last_scan_iso` (2026-12-06) or carried a newer tweet ID than the current anchor.
+
 ## 2026-12-06 — Weekly Verify
 
 - URLs verified: 2 OK / 46 total unique source URLs (168 tips, unchanged since 2026-11-01; all 14 daily scans from 2026-11-22 through 2026-12-05 logged "no changes," `last_scan_anchor_tweet_id` unchanged at `2125292098165612585`). Part A re-tested every distinct domain cited in TIPS.md directly via `WebFetch` this run (not assumed from history): `x.com`, `www.latent.space`, `www.ycombinator.com`, `every.to`, `www.threads.com`, `newsletter.pragmaticengineer.com`, and `www.lennysnewsletter.com` all failed with `getaddrinfo ENOTFOUND` (DNS-level — outside this session's allowed network domains, not a content-level 404/410), and `web.archive.org` failed outright ("Claude Code is unable to fetch from web.archive.org"). The only reachable hosts remain Anthropic's own `code.claude.com` (200, content live and current) and `platform.claude.com` (content live, redirects to `/docs/en/home`) — covering tips `#04.08`, `#09.05`, `#09.06`, `#09.07`, `#17.03`. The remaining 44 unique URLs on blocked hosts were not fetched individually — a host-level DNS block guarantees the same result for every URL on that host — and are left unverified rather than assigned a fabricated status.
