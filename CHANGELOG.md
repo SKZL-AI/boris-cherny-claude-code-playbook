@@ -6,6 +6,11 @@ Newest entries first.
 
 ---
 
+## 2026-12-08 — Routine Scan (no changes)
+
+- Scanned 6 sources, no new tips since `2125292098165612585`.
+- Searches run per routine order: `bcherny site:x.com`, `bcherny Claude Code tip`, `Boris Cherny new feature Claude Code`, plus fallback checks `site:threadreaderapp.com bcherny`, `site:threads.com boris_cherny`, and `howborisusesclaudecode.com latest` (and an extra "Boris Cherny Claude Code December 2026" check). X/Twitter itself is not crawlable by search; only third-party aggregators/mirrors (Rattibha, Thread Reader App, Digg, Product Hunt, blockchain.news) and secondary write-ups surfaced, all recapping pre-existing content from January–November 2026, already captured in TIPS.md. Nothing postdated `last_scan_iso` (2026-12-07) or carried a tweet ID newer than the current anchor, so the anchor is left unchanged.
+
 ## 2026-12-07 — Routine Scan (no changes)
 
 - Scanned 6 sources, no new tips since `2125292098165612585`.
