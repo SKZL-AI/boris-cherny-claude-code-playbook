@@ -6,6 +6,10 @@ Newest entries first.
 
 ---
 
+## 2026-12-10 — Routine Scan (no changes)
+
+- Scanned 6 sources, no new tips since `2125292098165612585`. Searches run per routine order: `bcherny site:x.com`, `bcherny Claude Code tip`, `Boris Cherny new feature Claude Code`, plus fallback checks `site:threadreaderapp.com bcherny`, `site:threads.com boris_cherny`, and `howborisusesclaudecode.com latest`. X.com, threadreaderapp.com, en.rattibha.com, and theindependentai.com all failed to resolve via direct fetch from this session (outside the network allowlist), so findings rely only on search-engine snippets, none of which postdated `last_scan_iso` (2026-12-08) or carried a tweet ID newer than the current anchor. One unverified lead (a possible NYT opinion essay by Boris Cherny around 2026-12-09) surfaced in snippets but could not be confirmed via direct fetch or a `site:nytimes.com` search, and would not be an actionable Claude Code tip regardless — not added. Anchor left unchanged.
+
 ## 2026-12-08 — Routine Scan (no changes)
 
 - Scanned 6 sources, no new tips since `2125292098165612585`.
