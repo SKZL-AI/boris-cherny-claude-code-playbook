@@ -6,6 +6,10 @@ Newest entries first.
 
 ---
 
+## 2026-12-14 — Routine Scan (no changes)
+
+- Scanned 6 sources, no new tips since `2125292098165612585`. Searches run per routine order: `bcherny site:x.com`, `bcherny Claude Code tip`, `Boris Cherny new feature Claude Code`, plus fallback checks `site:threadreaderapp.com bcherny`, `site:threads.com boris_cherny`, and `howborisusesclaudecode.com latest`. x.com, threadreaderapp.com, and en.rattibha.com again failed to resolve via direct fetch from this session (outside the network allowlist), so findings rely only on search-engine snippets. All snippets found were either undated secondary summaries or dated well before `last_scan_iso` (ranging from January through July 2026); none postdated the last scan (a ~24h window) or carried a tweet ID newer than the current anchor. Anchor left unchanged.
+
 ## 2026-12-13 — Routine Scan (no changes)
 
 - Scanned 6 sources, no new tips since `2125292098165612585`. Searches run per routine order: `bcherny site:x.com`, `bcherny Claude Code tip`, `Boris Cherny new feature Claude Code`, plus fallback checks `site:threadreaderapp.com bcherny`, `site:threads.com boris_cherny`, and `howborisusesclaudecode.com latest`. threadreaderapp.com again failed to resolve via direct fetch from this session (outside the network allowlist), so findings rely only on search-engine snippets. All snippets found were either undated secondary summaries or dated well before `last_scan_iso` (ranging from January through October 2026); none postdated the last scan or carried a tweet ID newer than the current anchor. Anchor left unchanged.
